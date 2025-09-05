@@ -21,3 +21,13 @@ Thumbs.db
 # build output
 dist/
 build/
+# dependencies
+node_modules/
+
+# environment
+.env
+*.env
+
+# logs
+*.log
+npm-debug.log*
